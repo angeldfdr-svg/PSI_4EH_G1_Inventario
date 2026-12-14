@@ -1,0 +1,68 @@
+[
+  {
+    "sku": "DK-001",
+    "titulo": "HP EliteDesk 800 G3 SFF i5-6500 256GB",
+    "preco": 169,
+    "stock": 4
+  },
+  {
+    "sku": "DK-002",
+    "titulo": "Dell OptiPlex 7050 SFF i7-7700 512GB",
+    "preco": 249,
+    "stock": 2
+  },
+  {
+    "sku": "DK-003",
+    "titulo": "Lenovo ThinkCentre M710q i5-7400T 256GB",
+    "preco": 169,
+    "stock": 3
+  },
+  {
+    "sku": "DK-004",
+    "titulo": "HP EliteDesk 800 G4 Mini i5-8500T 256GB",
+    "preco": 219,
+    "stock": 1
+  },
+  {
+    "sku": "DK-005",
+    "titulo": "Dell OptiPlex 3060 Micro i3-8100T 128GB",
+    "preco": 119,
+    "stock": 5
+  },
+  {
+    "sku": "DK-006",
+    "titulo": "Lenovo ThinkCentre M720s i5-8400 512GB",
+    "preco": 229,
+    "stock": 2
+  },
+  {
+    "sku": "DK-008",
+    "titulo": "HP ProDesk 600 G3 SFF i5-6500 500GB",
+    "preco": 149,
+    "stock": 3
+  },
+  {
+    "sku": "DK-009",
+    "titulo": "Lenovo ThinkCentre M920q i7-8700T 512GB",
+    "preco": 319,
+    "stock": 1
+  },
+  {
+    "sku": "DK-010",
+    "titulo": "Dell OptiPlex 5060 SFF i5-8500 256GB",
+    "preco": 199,
+    "stock": 2
+  },
+  {
+    "sku": "DK-013",
+    "titulo": "Lenovo ThinkCentre M700 i3-6100 128GB",
+    "preco": 99,
+    "stock": 6
+  },
+  {
+    "sku": "DK-015",
+    "titulo": "Dell OptiPlex 3070 SFF i5-9500 512GB",
+    "preco": 259,
+    "stock": 3
+  }
+]
